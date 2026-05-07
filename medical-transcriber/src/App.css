@@ -1,0 +1,108 @@
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.control-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.control-btn:hover {
+  background: #0056b3;
+}
+
+.control-btn.listening {
+  background: #dc3545;
+}
+
+.control-btn.listening:hover {
+  background: #bb2d3b;
+}
+
+.transcript-box {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  min-height: 400px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.transcript-entry {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.timestamp {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin-right: 1rem;
+}
+
+.speaker {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.doctor .speaker {
+  color: #1a73e8;
+}
+
+.patient .speaker {
+  color: #34a853;
+}
+
+.typing-indicator {
+  color: #6c757d;
+  margin-left: 0.5rem;
+  font-style: italic;
+}
+.transcript-entry.unclassified {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.typing-indicator {
+  color: #666;
+  font-size: 0.9em;
+  margin-left: 8px;
+}
+
+.transcript-entry {
+  margin: 10px 0;
+  padding: 12px;
+  background: #f8f9fa;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.transcript-entry.doctor {
+  border-color: #1a73e8;
+  background: #e3f2fd;
+}
+
+.transcript-entry.patient {
+  border-color: #34a853;
+  background: #e6f4ea;
+}
